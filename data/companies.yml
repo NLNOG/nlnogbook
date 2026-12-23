@@ -405,3 +405,8 @@ kmmgroep:
   name: KMM Groep B.V.
   site: https://kmmgroep.nl
   asn: 214836
+nordix:
+  name: Nordix
+  site: https://nordix.nl/
+  asn:
+  
